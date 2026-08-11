@@ -1,0 +1,14 @@
+# Node
+node_modules/
+.env
+
+# Build
+build/
+dist/
+
+# Truffle
+build/contracts/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+{
+  "name": "Audit & Compliance Framework",
+  "description": "A comprehensive auditing and compliance framework with participant manager, approval, and simulation.",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
